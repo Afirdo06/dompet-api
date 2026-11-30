@@ -1,0 +1,9 @@
+# Data lokal dan hasil build
+/data/
+*.exe
+/bin/
+coverage.out
+
+# Editor
+.vscode/
+.idea/
